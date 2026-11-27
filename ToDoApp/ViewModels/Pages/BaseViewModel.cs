@@ -10,7 +10,6 @@
 using System;
 using System.ComponentModel;
 using System.Timers;
-using Microsoft.Toolkit.Uwp.Notifications;
 using ToDoApp.Services;
 
 namespace ToDoApp.ViewModels.Pages
@@ -34,11 +33,7 @@ namespace ToDoApp.ViewModels.Pages
         // Método que envia uma notificação toast para o usuário com um título e mensagem específicos
         internal void NotifyUser(string title, string message)
         {
-            new ToastContentBuilder()
-                .AddText(title)
-                .AddText(message)
-                .SetToastScenario(ToastScenario.IncomingCall)
-                .Show();
+            System.Windows.MessageBox.Show(message, title);
         }
 
         // Método que atualiza a variável timePassed com o tempo restante formatado
