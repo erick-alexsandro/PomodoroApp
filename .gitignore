@@ -1,1 +1,5 @@
 appsettings.json
+
+.vs/
+**/bin/
+**/obj/
